@@ -1,0 +1,39 @@
+{
+  "reqlab": 1,
+  "id": "8gjciavn",
+  "name": "get",
+  "requests": [
+    {
+      "id": "7giqqrx3",
+      "name": "get.test",
+      "description": "",
+      "method": "GET",
+      "url": "{{base_url}}/products/1",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "auth": {
+        "type": "none",
+        "token": "",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "id": "5lbi4nwm",
+      "name": "del.test",
+      "description": "",
+      "method": "DELETE",
+      "url": "{{base_url}}/products/4",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "auth": {
+        "type": "none",
+        "token": "",
+        "username": "",
+        "password": ""
+      }
+    }
+  ]
+}
