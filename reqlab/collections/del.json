@@ -1,0 +1,23 @@
+{
+  "reqlab": 1,
+  "id": "rm70xwuz",
+  "name": "del",
+  "requests": [
+    {
+      "id": "n3ggluor",
+      "name": "upd.test",
+      "description": "",
+      "method": "PUT",
+      "url": "{{base_url}}/ccde",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "auth": {
+        "type": "none",
+        "token": "",
+        "username": "",
+        "password": ""
+      }
+    }
+  ]
+}
