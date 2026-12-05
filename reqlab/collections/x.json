@@ -1,0 +1,23 @@
+{
+  "reqlab": 1,
+  "id": "e65jnsod",
+  "name": "x",
+  "requests": [
+    {
+      "id": "oduocka0",
+      "name": "req.dev",
+      "description": "",
+      "method": "GET",
+      "url": "{{base_url}}/",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "auth": {
+        "type": "none",
+        "token": "",
+        "username": "",
+        "password": ""
+      }
+    }
+  ]
+}
