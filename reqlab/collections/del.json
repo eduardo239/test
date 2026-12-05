@@ -18,6 +18,22 @@
         "username": "",
         "password": ""
       }
+    },
+    {
+      "id": "t1g0svp1",
+      "name": "novo.test",
+      "description": "",
+      "method": "GET",
+      "url": "{{base_url}}/carts/1",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "auth": {
+        "type": "none",
+        "token": "",
+        "username": "",
+        "password": ""
+      }
     }
   ]
 }
